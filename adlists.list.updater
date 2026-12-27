@@ -2,21 +2,21 @@
 https://justdomains.github.io/blocklists/lists/easylist-justdomains.txt
 # EasyPrivacy
 https://justdomains.github.io/blocklists/lists/easyprivacy-justdomains.txt
-# AdGuard Filter
+# AdGuard DNS filter
 https://justdomains.github.io/blocklists/lists/adguarddns-justdomains.txt
-# block coin miners
+# Coin miners
 https://justdomains.github.io/blocklists/lists/nocoin-justdomains.txt
 # Spotify ads
 https://raw.githubusercontent.com/dfederlein/dnsbl-dfed/master/spotifyads.txt
-# Spam 404
+# Spam404
 https://raw.githubusercontent.com/hectorm/hmirror/master/data/spam404.com/list.txt
 # AdAway
 https://raw.githubusercontent.com/hectorm/hmirror/master/data/adaway.org/list.txt
-# phishing (last 30 days)
+# Phishing (last 30 days)
 https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Phishing-Angriffe
-# spam mails (phishing)
+# Spam mails (phishing)
 https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/spam.mails
-# windows telemetry
+# Windows telemetry
 https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/dnscrypt/spy.txt
 # StevenBlack/hosts (adware + malware)
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
 # Disconnect.me SimpleTracking
 https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
-# osint.digitalside.it malicious domains + malware
+# osint.digitalside.it (malicious domains + malware)
 https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt
-# Ads, Mobile Ads, Phishing, Malvertising, Malware, Spyware, Ransomware, CryptoJacking and some Telemetry, Analytics, Tracking
+# OISD (ads, mobile ads, phishing, malvertising, malware, spyware, ransomware, cryptojacking, telemetry, analytics, tracking)
 https://big.oisd.nl/
