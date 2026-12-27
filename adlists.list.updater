@@ -24,8 +24,6 @@ https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
 # Disconnect.me SimpleTracking
 https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
-# abuse.ch malicious domains + malware
-https://urlhaus.abuse.ch/downloads/hostfile/
 # osint.digitalside.it malicious domains + malware
 https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt
 # Ads, Mobile Ads, Phishing, Malvertising, Malware, Spyware, Ransomware, CryptoJacking and some Telemetry, Analytics, Tracking
